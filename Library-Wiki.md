@@ -1,4 +1,3 @@
-# Library Wiki
 ## Sections
 - [Process](#Process)
 - [Assumptions](#Assumptions)
